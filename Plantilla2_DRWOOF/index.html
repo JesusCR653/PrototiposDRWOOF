@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DR. WOOF - Registro de Paciente</title>
+
+    <link rel="stylesheet" href="http://fonts.googleapis.com/css?family=Roboto:400,100,300,500">
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/font-awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" href="assets/css/form-elements.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="shortcut icon" href="assets/ico/favicon.png">
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="assets/ico/apple-touch-icon-144-precomposed.png">
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="assets/ico/apple-touch-icon-114-precomposed.png">
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="assets/ico/apple-touch-icon-72-precomposed.png">
+    <link rel="apple-touch-icon-precomposed" href="assets/ico/apple-touch-icon-57-precomposed.png">
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-inverse navbar-no-bg" role="navigation">
+        <div class="container">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#top-navbar-1">
+                    <span class="sr-only">Navegación</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="index.html">DR. WOOF - Sistema Veterinario</a>
+            </div>
+            <div class="collapse navbar-collapse" id="top-navbar-1">
+                <ul class="nav navbar-nav navbar-right">
+                    <li>
+                        <span class="li-text">
+                            Encuéntranos en
+                        </span> 
+                        <span class="li-social">
+                            <a href="#" target="_blank"><i class="fa fa-facebook"></i></a> 
+                            <a href="#" target="_blank"><i class="fa fa-twitter"></i></a> 
+                            <a href="#" target="_blank"><i class="fa fa-instagram"></i></a> 
+                        </span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="top-content">
+        <div class="container">
+            
+            <div class="row">
+                <div class="col-sm-8 col-sm-offset-2 text">
+                    <h1>Registro de <strong>Nuevo Paciente</strong></h1>
+                    <div class="description">
+                        <p>
+                            Ingresa los datos del propietario y la mascota para generar su 
+                            <strong>Expediente Digital y Código QR</strong> personalizado en DR. WOOF.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-sm-10 col-sm-offset-1 col-md-8 col-md-offset-2 col-lg-6 col-lg-offset-3 form-box">
+                    <form role="form" action="" method="post" class="f1">
+
+                        <h3>Alta de Mascota</h3>
+                        <p>Completa los pasos en el sistema DR. WOOF para finalizar el registro</p>
+                        <div class="f1-steps">
+                            <div class="f1-progress">
+                                <div class="f1-progress-line" data-now-value="12.5" data-number-of-steps="4" style="width: 12.5%;"></div>
+                            </div>
+                            <div class="f1-step active">
+                                <div class="f1-step-icon"><i class="fa fa-user"></i></div>
+                                <p>Dueño</p>
+                            </div>
+                            <div class="f1-step">
+                                <div class="f1-step-icon"><i class="fa fa-paw"></i></div>
+                                <p>Mascota</p>
+                            </div>
+                            <div class="f1-step">
+                                <div class="f1-step-icon"><i class="fa fa-medkit"></i></div>
+                                <p>Salud</p>
+                            </div>
+                            <div class="f1-step">
+                                <div class="f1-step-icon"><i class="fa fa-qrcode"></i></div>
+                                <p>Finalizar</p>
+                            </div>
+                        </div>
+                        
+                        <fieldset>
+                            <h4>Datos del Propietario:</h4>
+                            <div class="form-group">
+                                <label class="sr-only" for="f1-first-name">Nombre(s)</label>
+                                <input type="text" name="f1-first-name" placeholder="Nombre(s)..." class="f1-first-name form-control" id="f1-first-name">
+                            </div>
+                            <div class="form-group">
+                                <label class="sr-only" for="f1-last-name">Apellidos</label>
+                                <input type="text" name="f1-last-name" placeholder="Apellidos..." class="f1-last-name form-control" id="f1-last-name">
+                            </div>
+                            <div class="form-group">
+                                <label class="sr-only" for="f1-phone">Teléfono de contacto</label>
+                                <input type="text" name="f1-phone" placeholder="Teléfono / WhatsApp..." class="f1-phone form-control" id="f1-phone">
+                            </div>
+                            <div class="f1-buttons">
+                                <button type="button" class="btn btn-next">Siguiente</button>
+                            </div>
+                        </fieldset>
+
+                        <fieldset>
+                            <h4>Información de la Mascota:</h4>
+                            <div class="form-group">
+                                <label class="sr-only" for="f1-pet-name">Nombre de la mascota</label>
+                                <input type="text" name="f1-pet-name" placeholder="Nombre de la mascota..." class="f1-pet-name form-control" id="f1-pet-name">
+                            </div>
+                            <div class="form-group">
+                                <label class="sr-only" for="f1-breed">Raza</label>
+                                <input type="text" name="f1-breed" placeholder="Raza (ej. Poodle, Husky)..." class="f1-breed form-control" id="f1-breed">
+                            </div>
+                            <div class="form-group">
+                                <label class="sr-only" for="f1-age">Edad aproximada</label>
+                                <input type="text" name="f1-age" placeholder="Edad (años o meses)..." class="f1-age form-control" id="f1-age">
+                            </div>
+                            <div class="f1-buttons">
+                                <button type="button" class="btn btn-previous">Anterior</button>
+                                <button type="button" class="btn btn-next">Siguiente</button>
+                            </div>
+                        </fieldset>
+                        
+                        <fieldset>
+                            <h4>Antecedentes Médicos:</h4>
+                            <div class="form-group">
+                                <label class="sr-only" for="f1-allergies">Alergias</label>
+                                <input type="text" name="f1-allergies" placeholder="¿Tiene alergias?..." class="f1-allergies form-control" id="f1-allergies">
+                            </div>
+                            <div class="form-group">
+                                <label class="sr-only" for="f1-observations">Observaciones adicionales</label>
+                                <textarea name="f1-observations" placeholder="Observaciones o padecimientos previos..." 
+                                          class="f1-observations form-control" id="f1-observations"></textarea>
+                            </div>
+                            <div class="f1-buttons">
+                                <button type="button" class="btn btn-previous">Anterior</button>
+                                <button type="button" class="btn btn-next">Siguiente</button>
+                            </div>
+                        </fieldset>
+
+                        <fieldset>
+                            <h4>Confirmación de Registro en DR. WOOF:</h4>
+                            <p>Al hacer clic en registrar, se generará el identificador QR para el collar y se abrirá el expediente clínico de la mascota.</p>
+                            <div class="form-group">
+                                <label class="sr-only" for="f1-email">Correo para envío de QR</label>
+                                <input type="text" name="f1-email" placeholder="Correo electrónico del dueño..." class="f1-email form-control" id="f1-email">
+                            </div>
+                            <div class="f1-buttons">
+                                <button type="button" class="btn btn-previous">Anterior</button>
+                                <button type="submit" class="btn btn-submit">Registrar Paciente</button>
+                            </div>
+                        </fieldset>
+                    
+                    </form>
+                </div>
+            </div>
+                
+        </div>
+    </div>
+
+    <script src="assets/js/jquery-1.11.1.min.js"></script>
+    <script src="assets/bootstrap/js/bootstrap.min.js"></script>
+    <script src="assets/js/jquery.backstretch.min.js"></script>
+    <script src="assets/js/retina-1.1.0.min.js"></script>
+    <script src="assets/js/scripts.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>DR. WOOF - Gestión Veterinaria Inteligente</title>
+  <meta content="Sistema integrador para la gestión de expediente y registro canino" name="description">
+  <meta content="veterinaria, dr woof, mascotas, qr, gestion medica" name="keywords">
+
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,600,600i,700,700i,900" rel="stylesheet">
+
+  <link href="assets/vendor/animate.css/animate.min.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <link href="assets/css/style.css" rel="stylesheet">
+
+  </head>
+
+<body>
+
+  <section id="topbar" class="d-flex align-items-center">
+    <div class="container d-flex justify-content-center justify-content-md-between">
+      <div class="contact-info d-flex align-items-center">
+        <i class="bi bi-envelope-fill"></i><a href="mailto:contacto@drwoof.com">contacto@drwoof.com</a>
+        <i class="bi bi-phone-fill phone-icon"></i> +52 248 123 4567
+      </div>
+      <div class="social-links d-none d-md-block">
+        <a href="#" class="twitter"><i class="bi bi-twitter"></i></a>
+        <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></i></a>
+      </div>
+    </div>
+  </section>
+
+  <header id="header" class="d-flex align-items-center">
+    <div class="container d-flex align-items-center">
+
+      <div class="logo me-auto">
+        <h1><a href="index.html">DR. WOOF</a></h1>
+      </div>
+
+      <nav id="navbar" class="navbar">
+        <ul>
+          <li><a class="nav-link scrollto active" href="#hero">Inicio</a></li>
+          <li><a class="nav-link scrollto" href="#about">Proyecto</a></li>
+          <li><a class="nav-link scrollto" href="#services">Funciones</a></li>
+          <li class="dropdown"><a href="#"><span>Módulos</span> <i class="bi bi-chevron-down"></i></a>
+            <ul>
+              <li><a href="#">Expedientes</a></li>
+              <li class="dropdown"><a href="#"><span>Administración</span> <i class="bi bi-chevron-right"></i></a>
+                <ul>
+                  <li><a href="#">Inventario</a></li>
+                  <li><a href="#">Citas</a></li>
+                  <li><a href="#">Ventas</a></li>
+                  <li><a href="#">Usuarios</a></li>
+                  <li><a href="#">Reportes</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Registro QR</a></li>
+              <li><a href="#">Consultas</a></li>
+              <li><a href="#">Estética</a></li>
+            </ul>
+          </li>
+          <li><a class="nav-link scrollto" href="#contact">Contacto</a></li>
+        </ul>
+        <i class="bi bi-list mobile-nav-toggle"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <section id="hero">
+    <div class="hero-container">
+      <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+
+        <ol class="carousel-indicators" id="hero-carousel-indicators"></ol>
+
+        <div class="carousel-inner" role="listbox">
+
+          <div class="carousel-item active" style="background-image: url('assets/img/slide/slide-1.jpg');">
+            <div class="carousel-container">
+              <div class="carousel-content container">
+                <h2 class="animate__animated animate__fadeInDown">Bienvenidos a <span>DR. WOOF</span></h2>
+                <p class="animate__animated animate__fadeInUp">Innovando en la atención de tu mascota. Un sistema integral diseñado para el control eficiente de expedientes, citas y seguimiento médico mediante tecnología QR.</p>
+                <a href="#about" class="btn-get-started animate__animated animate__fadeInUp scrollto">Leer más</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item" style="background-image: url('assets/img/slide/slide-2.jpg');">
+            <div class="carousel-container">
+              <div class="carousel-content container">
+                <h2 class="animate__animated animate__fadeInDown">Identificación Inteligente</h2>
+                <p class="animate__animated animate__fadeInUp">Modernizamos el registro de nuestros pacientes. Seguridad, rapidez y acceso inmediato al historial clínico a través de un código único.</p>
+                <a href="#about" class="btn-get-started animate__animated animate__fadeInUp scrollto">Leer más</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item" style="background-image: url('assets/img/slide/slide-3.jpg');">
+            <div class="carousel-container">
+              <div class="carousel-content container">
+                <h2 class="animate__animated animate__fadeInDown">Control Clínico Especializado</h2>
+                <p class="animate__animated animate__fadeInUp">Desde la primera consulta hasta sus servicios de estética. Centralizamos toda la atención médica en una interfaz diseñada para su bienestar.</p>
+                <a href="#about" class="btn-get-started animate__animated animate__fadeInUp scrollto">Leer más</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <a class="carousel-control-prev" href="#heroCarousel" role="button" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon bi bi-chevron-left" aria-hidden="true"></span>
+        </a>
+        <a class="carousel-control-next" href="#heroCarousel" role="button" data-bs-slide="next">
+          <span class="carousel-control-next-icon bi bi-chevron-right" aria-hidden="true"></span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <main id="main">
+
+    <section id="about" class="about">
+      <div class="container" data-aos="fade-up">
+
+        <div class="row no-gutters">
+          <div class="col-lg-6 video-box">
+            <img src="assets/img/about.jpg" class="img-fluid" alt="">
+            <a href="https://www.youtube.com/watch?v=jDDaplaOz7Q" class="venobox play-btn mb-4" data-vbtype="video" data-autoplay="true"></a>
+          </div>
+
+          <div class="col-lg-6 d-flex flex-column justify-content-center about-content">
+
+            <div class="section-title">
+              <h2>Sobre Nuestro Sistema</h2>
+              <p>DR. WOOF es la herramienta tecnológica que permite a nuestra clínica digitalizar procesos y mejorar el seguimiento médico de cada paciente canino.</p>
+            </div>
+
+            <div class="icon-box" data-aos="fade-up" data-aos-delay="100">
+              <div class="icon"><i class="bx bx-fingerprint"></i></div>
+              <h4 class="title"><a href="">Identidad Digital</a></h4>
+              <p class="description">Vinculamos a cada paciente con un perfil QR único para facilitar el registro de vacunas y antecedentes clínicos.</p>
+            </div>
+
+            <div class="icon-box" data-aos="fade-up" data-aos-delay="100">
+              <div class="icon"><i class="bx bx-gift"></i></div>
+              <h4 class="title"><a href="">Atención Personalizada</a></h4>
+              <p class="description">Centralizamos servicios médicos y estéticos en una sola base de datos para una atención más rápida y precisa.</p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="about-lists">
+      <div class="container">
+
+        <div class="row no-gutters">
+
+          <div class="col-lg-4 col-md-6 content-item" data-aos="fade-up">
+            <span>01</span>
+            <h4>Expedientes Digitales</h4>
+            <p>Almacenamos de forma segura historiales, antecedentes y diagnósticos médicos de cada paciente.</p>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item" data-aos="fade-up" data-aos-delay="100">
+            <span>02</span>
+            <h4>Agenda de Citas</h4>
+            <p>Sistema de calendario optimizado para consultas médicas y servicios de estética canina.</p>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item" data-aos="fade-up" data-aos-delay="200">
+            <span>03</span>
+            <h4>Control de Inventario</h4>
+            <p>Gestión precisa de medicamentos, accesorios y productos disponibles en nuestra clínica.</p>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item" data-aos="fade-up" data-aos-delay="300">
+            <span>04</span>
+            <h4>Registro QR</h4>
+            <p>Acceso instantáneo al historial clínico y datos del dueño mediante el escaneo del identificador.</p>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item" data-aos="fade-up" data-aos-delay="400">
+            <span>05</span>
+            <h4>Seguridad de Datos</h4>
+            <p>Protección total de la información clínica y de contacto registrada en nuestra plataforma.</p>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item" data-aos="fade-up" data-aos-delay="500">
+            <span>06</span>
+            <h4>Historial de Servicios</h4>
+            <p>Reportes detallados de visitas previas, tratamientos y preferencias de cada mascota.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section class="counts section-bg">
+      <div class="container">
+
+        <div class="row">
+
+          <div class="col-lg-3 col-md-6 text-center" data-aos="fade-up">
+            <div class="count-box">
+              <i class="bi bi-simple-smile" style="color: #20b38e;"></i>
+              <span data-purecounter-start="0" data-purecounter-end="100" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Pacientes Felices</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 text-center" data-aos="fade-up" data-aos-delay="200">
+            <div class="count-box">
+              <i class="bi bi-document-folder" style="color: #c042ff;"></i>
+              <span data-purecounter-start="0" data-purecounter-end="350" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Expedientes Médicos</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 text-center" data-aos="fade-up" data-aos-delay="400">
+            <div class="count-box">
+              <i class="bi bi-live-support" style="color: #46d1ff;"></i>
+              <span data-purecounter-start="0" data-purecounter-end="24" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Horas de Atención</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 text-center" data-aos="fade-up" data-aos-delay="600">
+            <div class="count-box">
+              <i class="bi bi-users-alt-5" style="color: #ffb459;"></i>
+              <span data-purecounter-start="0" data-purecounter-end="5" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Especialistas</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+          <h2>Funciones Principales</h2>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up">
+            <div class="icon"><i class="bi bi-chat-left-dots"></i></div>
+            <h4 class="title"><a href="">Consulta Médica</a></h4>
+            <p class="description">Seguimiento detallado de síntomas y planes de tratamiento prescritos.</p>
+          </div>
+          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="100">
+            <div class="icon"><i class="bi bi-bounding-box"></i></div>
+            <h4 class="title"><a href="">Vacunación</a></h4>
+            <p class="description">Control del esquema preventivo con alertas para próximas dosis.</p>
+          </div>
+          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="200">
+            <div class="icon"><i class="bi bi-globe"></i></div>
+            <h4 class="title"><a href="">Base en la Nube</a></h4>
+            <p class="description">Acceso a la información desde cualquier equipo dentro de la clínica.</p>
+          </div>
+          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="300">
+            <div class="icon"><i class="bi bi-broadcast"></i></div>
+            <h4 class="title"><a href="">Identificación QR</a></h4>
+            <p class="description">Tecnología de escaneo rápido para la atención inmediata en recepción.</p>
+          </div>
+          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="400">
+            <div class="icon"><i class="bi bi-brightness-high"></i></div>
+            <h4 class="title"><a href="">Servicios de Estética</a></h4>
+            <p class="description">Registro de baños, cortes e higiene general con historial de servicios.</p>
+          </div>
+          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="500">
+            <div class="icon"><i class="bi bi-calendar2-week"></i></div>
+            <h4 class="title"><a href="">Gestión de Citas</a></h4>
+            <p class="description">Organización eficiente de los horarios de consulta y médicos disponibles.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="faq" class="faq section-bg">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+          <h2>Preguntas Frecuentes</h2>
+        </div>
+
+        <div class="row  d-flex align-items-stretch">
+
+          <div class="col-lg-6 faq-item" data-aos="fade-up">
+            <h4>¿Cómo se registra mi mascota?</h4>
+            <p>
+              En su primera visita, capturamos sus datos básicos y generamos su expediente digital vinculado a un identificador QR único.
+            </p>
+          </div>
+
+          <div class="col-lg-6 faq-item" data-aos="fade-up" data-aos-delay="100">
+            <h4>¿Mis datos personales están protegidos?</h4>
+            <p>
+              Sí, toda la información de los propietarios y el historial médico se maneja bajo estrictos protocolos de privacidad internos.
+            </p>
+          </div>
+
+          <div class="col-lg-6 faq-item" data-aos="fade-up" data-aos-delay="200">
+            <h4>¿Qué información contiene el QR?</h4>
+            <p>
+              El código permite al médico veterinario acceder rápidamente al historial de vacunas, alergias y antecedentes importantes.
+            </p>
+          </div>
+
+          <div class="col-lg-6 faq-item" data-aos="fade-up" data-aos-delay="300">
+            <h4>¿Puedo agendar citas por teléfono?</h4>
+            <p>
+              Sí, el personal de recepción registrará tu cita directamente en el sistema DR. WOOF para asegurar tu lugar.
+            </p>
+          </div>
+
+          <div class="col-lg-6 faq-item" data-aos="fade-up" data-aos-delay="400">
+            <h4>¿El sistema registra los medicamentos vendidos?</h4>
+            <p>
+              Efectivamente, el módulo de inventario descuenta automáticamente los productos utilizados en consulta o vendidos en mostrador.
+            </p>
+          </div>
+
+          <div class="col-lg-6 faq-item" data-aos="fade-up" data-aos-delay="500">
+            <h4>¿Se puede ver el historial de vacunas?</h4>
+            <p>
+              Claro, el sistema mantiene un registro cronológico de todas las aplicaciones realizadas en nuestra clínica.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+          <h2>Contacto</h2>
+        </div>
+
+        <div class="row">
+
+          <div class="col-lg-6 d-flex" data-aos="fade-up">
+            <div class="info-box">
+              <i class="bx bx-map"></i>
+              <h3>Nuestra Clínica</h3>
+              <p>San Martín Texmelucan, Puebla, México</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 d-flex" data-aos="fade-up" data-aos-delay="100">
+            <div class="info-box">
+              <i class="bx bx-envelope"></i>
+              <h3>Email</h3>
+              <p>contacto@drwoof.com</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 d-flex" data-aos="fade-up" data-aos-delay="200">
+            <div class="info-box ">
+              <i class="bx bx-phone-call"></i>
+              <h3>Teléfono</h3>
+              <p>+52 248 123 4567</p>
+            </div>
+          </div>
+
+          <div class="col-lg-12" data-aos="fade-up" data-aos-delay="300">
+            <form action="forms/contact.php" method="post" role="form" class="php-email-form">
+              <div class="row">
+                <div class="col-lg-6 form-group">
+                  <input type="text" name="name" class="form-control" id="name" placeholder="Tu Nombre" required>
+                </div>
+                <div class="col-lg-6 form-group">
+                  <input type="email" class="form-control" name="email" id="email" placeholder="Tu Email" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <input type="text" class="form-control" name="subject" id="subject" placeholder="Asunto" required>
+              </div>
+              <div class="form-group">
+                <textarea class="form-control" name="message" rows="5" placeholder="Mensaje" required></textarea>
+              </div>
+              <div class="my-3">
+                <div class="loading">Cargando</div>
+                <div class="error-message"></div>
+                <div class="sent-message">Tu mensaje ha sido enviado. ¡Gracias!</div>
+              </div>
+              <div class="text-center"><button type="submit">Enviar Mensaje</button></div>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row">
+
+          <div class="col-lg-3 col-md-6 footer-info">
+            <h3>DR. WOOF</h3>
+            <p>
+              Moyotzingo, Puebla<br>
+              México<br><br>
+              <strong>Teléfono:</strong> +52 248 123 4567<br>
+              <strong>Email:</strong> contacto@drwoof.com<br>
+            </p>
+            <div class="social-links mt-3">
+              <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
+              <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
+              <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>
+              <a href="#" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6 footer-links">
+            <h4>Navegación</h4>
+            <ul>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Inicio</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Nuestra Clínica</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Funciones</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Aviso de Privacidad</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6 footer-links">
+            <h4>Módulos del Sistema</h4>
+            <ul>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Control de Inventario</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Historial Clínico</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Registro de Pacientes</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Citas y Estética</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4 col-md-6 footer-newsletter">
+            <h4>Boletín Informativo</h4>
+            <p>Suscríbete para recibir consejos de salud canina y noticias de nuestra clínica.</p>
+            <form action="" method="post">
+              <input type="email" name="email"><input type="submit" value="Suscribirse">
+            </form>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="copyright">
+        &copy; Copyright <strong><span>DR. WOOF</span></strong>. JCR Systems
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/purecounter/purecounter.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
